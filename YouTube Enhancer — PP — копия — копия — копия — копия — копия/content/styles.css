@@ -1,0 +1,42 @@
+/* YouTube Enhancer Styles - VISUAL REMASTER v1.2.5 (LASER-FIXED v1.2.4) */
+
+[data-yte-hidden="1"] {
+  display: none !important;
+}
+
+html[data-yte-hide-home="1"] ytd-guide-entry-renderer:has(a[href="/"]) {
+  display: none !important;
+}
+
+html[data-yte-hide-you-button="1"] ytd-guide-entry-renderer:has(a[href="/feed/you"]) {
+  display: none !important;
+}
+
+html[data-yte-hide-subscriptions-menu-item="1"] ytd-guide-entry-renderer:has(a[href="/feed/subscriptions"]):not([is-header]) {
+  display: none !important;
+}
+
+html[data-yte-hide-shorts-menu-item="1"] ytd-guide-entry-renderer:has(a[href="/shorts"]):not([is-header]) {
+  display: none !important;
+}
+
+ytd-guide-section-renderer[data-yte-hidden="1"] {
+  display: none !important;
+}
+
+ytd-guide-entry-renderer[data-yte-hidden="1"] {
+  display: none !important;
+}
+
+ytd-rich-item-renderer[data-yte-hidden="1"] {
+  display: none !important;
+}
+
+button[data-yte-hidden="1"] {
+  display: none !important;
+}
+
+/* Additional selectors for better compatibility */
+[data-yte-hidden="1"] {
+  display: none !important;
+}

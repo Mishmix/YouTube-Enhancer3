@@ -1,0 +1,252 @@
+{
+  "appName": {
+    "message": "YouTube Enhancer от Mishmix"
+  },
+  "appDesc": {
+    "message": "Очистите YouTube с ЛАЗЕРНОЙ точностью и ЯРКИМ стилем! 🎨"
+  },
+
+  "grpPrimaryMenu": {
+    "message": "🏠 Основное меню"
+  },
+  "grpPersonalNav": {
+    "message": "👤 Личная навигация"
+  },
+  "grpContentFiltering": {
+    "message": "🎵 Фильтрация контента"
+  },
+  "grpInterfaceElements": {
+    "message": "🎨 Элементы интерфейса"
+  },
+  "grpMoreFromYT": {
+    "message": "📺 Дополнительные сервисы YouTube"
+  },
+  "grpSystemLinks": {
+    "message": "⚙️ Служебные разделы и ссылки"
+  },
+
+  "hideHome_title": {
+    "message": "Скрыть Главную"
+  },
+  "hideHome_desc": {
+    "message": "Скрыть кнопку Главная в боковом меню"
+  },
+
+  "hideYouButton_title": {
+    "message": "Скрыть кнопку Вы"
+  },
+  "hideYouButton_desc": {
+    "message": "Скрыть кнопку Вы из бокового меню"
+  },
+
+  "hideSubscriptionsMenuItem_title": {
+    "message": "Скрыть пункт Подписки"
+  },
+  "hideSubscriptionsMenuItem_desc": {
+    "message": "Скрыть основной пункт меню Подписки"
+  },
+
+  "hideSubscriptionsChannelsList_title": {
+    "message": "Скрыть список каналов подписок"
+  },
+  "hideSubscriptionsChannelsList_desc": {
+    "message": "Скрыть список подписанных каналов под Подписками (ЛАЗЕРНАЯ ТОЧНОСТЬ v1.2.4+)"
+  },
+
+  "removeEmptySubscriptionsBlock_title": {
+    "message": "Удалить пустой блок подписок"
+  },
+  "removeEmptySubscriptionsBlock_desc": {
+    "message": "Скрыть весь раздел подписок, если не видно каналов"
+  },
+
+  "hideCollapseButton_title": {
+    "message": "Скрыть кнопку сворачивания"
+  },
+  "hideCollapseButton_desc": {
+    "message": "Скрыть кнопку Свернуть/Показать больше в разделе подписок"
+  },
+
+  "hideShortsMenuItem_title": {
+    "message": "Скрыть пункт Shorts"
+  },
+  "hideShortsMenuItem_desc": {
+    "message": "Скрыть пункт меню YouTube Shorts"
+  },
+
+  "hideYouTubeMusicMenuItem_title": {
+    "message": "Скрыть пункт YouTube Music"
+  },
+  "hideYouTubeMusicMenuItem_desc": {
+    "message": "Скрыть ссылку на YouTube Music"
+  },
+
+  "hideDownloads_title": {
+    "message": "Скрыть Загрузки"
+  },
+  "hideDownloads_desc": {
+    "message": "Скрыть пункт меню Загрузки"
+  },
+
+  "hideYourVideos_title": {
+    "message": "Скрыть Ваши видео"
+  },
+  "hideYourVideos_desc": {
+    "message": "Скрыть Ваши видео и страницы видео канала"
+  },
+
+  "hideNavigatorBlock_title": {
+    "message": "Скрыть блок Навигатор"
+  },
+  "hideNavigatorBlock_desc": {
+    "message": "Скрыть весь раздел Навигатор с Играми, Музыкой, Спортом и т.д."
+  },
+
+  "hideHistory_title": {
+    "message": "Скрыть Историю"
+  },
+  "hideHistory_desc": {
+    "message": "Скрыть пункт История просмотров (ЗАЩИЩЕНО от скрытия при работе с подписками)"
+  },
+
+  "hidePlaylists_title": {
+    "message": "Скрыть Плейлисты"
+  },
+  "hidePlaylists_desc": {
+    "message": "Скрыть все плейлисты кроме Посмотреть позже и Понравившиеся (ЗАЩИЩЕНО)"
+  },
+
+  "hideWatchLater_title": {
+    "message": "Скрыть Посмотреть позже"
+  },
+  "hideWatchLater_desc": {
+    "message": "Скрыть плейлист Посмотреть позже (ЗАЩИЩЕНО)"
+  },
+
+  "hideLiked_title": {
+    "message": "Скрыть Понравившиеся"
+  },
+  "hideLiked_desc": {
+    "message": "Скрыть плейлист Понравившиеся видео (ЗАЩИЩЕНО)"
+  },
+
+  "hideYourClips_title": {
+    "message": "Скрыть Ваши клипы"
+  },
+  "hideYourClips_desc": {
+    "message": "Скрыть пункт меню Ваши клипы (ЗАЩИЩЕНО)"
+  },
+
+  "hideJams_title": {
+    "message": "Скрыть Джемы"
+  },
+  "hideJams_desc": {
+    "message": "Скрыть Джем-плейлисты из рекомендаций на главной"
+  },
+
+  "hideAutoDubInfo_title": {
+    "message": "Скрыть инфо об автодубляже"
+  },
+  "hideAutoDubInfo_desc": {
+    "message": "Скрыть информацию об автодубляже на страницах видео"
+  },
+
+  "hideCreateButton_title": {
+    "message": "Скрыть кнопку Создать"
+  },
+  "hideCreateButton_desc": {
+    "message": "Скрыть кнопку Создать в верхней навигации"
+  },
+
+  "hideSponsorshipElements_title": {
+    "message": "Скрыть элементы спонсорства"
+  },
+  "hideSponsorshipElements_desc": {
+    "message": "Скрыть все кнопки и разделы связанные со спонсорством"
+  },
+
+  "hideYouTubeStudio_title": {
+    "message": "Скрыть YouTube Studio"
+  },
+  "hideYouTubeStudio_desc": {
+    "message": "Скрыть ссылку на YouTube Studio"
+  },
+
+  "hideYouTubeKids_title": {
+    "message": "Скрыть YouTube Kids"
+  },
+  "hideYouTubeKids_desc": {
+    "message": "Скрыть ссылку на YouTube Kids"
+  },
+
+  "hideMoreFromYouTubeBlockWhenEmpty_title": {
+    "message": "Скрыть пустой блок Другие сервисы"
+  },
+  "hideMoreFromYouTubeBlockWhenEmpty_desc": {
+    "message": "Скрыть раздел Другие сервисы YouTube, когда нет видимых элементов"
+  },
+
+  "hideReportHistory_title": {
+    "message": "Скрыть Историю жалоб"
+  },
+  "hideReportHistory_desc": {
+    "message": "Скрыть ссылку История жалоб"
+  },
+
+  "hideHelp_title": {
+    "message": "Скрыть Справку"
+  },
+  "hideHelp_desc": {
+    "message": "Скрыть ссылки Справка и Поддержка"
+  },
+
+  "hideSendFeedback_title": {
+    "message": "Скрыть Отправить отзыв"
+  },
+  "hideSendFeedback_desc": {
+    "message": "Скрыть ссылку Отправить отзыв"
+  },
+
+  "hideGuidePrimarySecondaryLinks_title": {
+    "message": "Скрыть служебные ссылки"
+  },
+  "hideGuidePrimarySecondaryLinks_desc": {
+    "message": "Скрыть основные и вторичные служебные ссылки внизу"
+  },
+
+  "removeCopyrightNode_title": {
+    "message": "Удалить копирайт"
+  },
+  "removeCopyrightNode_desc": {
+    "message": "Удалить уведомление об авторских правах из бокового меню"
+  },
+
+  "hideSettings_title": {
+    "message": "Скрыть Настройки"
+  },
+  "hideSettings_desc": {
+    "message": "Скрыть пункт меню Настройки"
+  },
+
+  "enableAll": {
+    "message": "✨ Включить всё"
+  },
+  "disableAll": {
+    "message": "🔥 Отключить всё"
+  },
+  "export": {
+    "message": "📤 Экспорт"
+  },
+  "import": {
+    "message": "📥 Импорт"
+  },
+  "searchPlaceholder": {
+    "message": "🔍 Поиск твиков..."
+  },
+  "savedToast": {
+    "message": "🎉 Настройки сохранены!"
+  },
+  "noResults": {
+    "message": "🤷‍♂️ Не найдено твиков по вашему запросу"
+  }
+}

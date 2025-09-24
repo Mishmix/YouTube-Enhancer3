@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="appName">YouTube Enhancer от Mishmix v1.2.5 🎨</title>
+  <link rel="stylesheet" href="options.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Theme Selector -->
+  <div class="theme-selector">
+    <div class="theme-option" data-theme="sunset">🌅</div>
+    <div class="theme-option" data-theme="ocean">🌊</div>
+    <div class="theme-option" data-theme="forest">🌲</div>
+    <div class="theme-option" data-theme="neon">⚡</div>
+    <div class="theme-option active" data-theme="default">🎨</div>
+  </div>
+
+  <div class="container">
+    <header class="header">
+      <div class="header-bg-animation"></div>
+      <h1 class="app-title">
+        <div class="app-icon">🎬</div>
+        <div class="title-content">
+          <div class="main-title" data-i18n="appName">YouTube Enhancer от Mishmix</div>
+          <div class="version-badge">v1.2.5 🎨 VISUAL REMASTER</div>
+          <p class="app-description" data-i18n="appDesc">Очистите YouTube с ЛАЗЕРНОЙ точностью и ЯРКИМ стилем!</p>
+        </div>
+        <div class="header-particles"></div>
+      </h1>
+    </header>
+
+    <div class="toolbar">
+      <button id="enableAll" class="btn btn-disabled magic-btn">
+        <span class="btn-text" data-i18n="enableAll">Включить всё</span>
+        <div class="btn-sparkle">✨</div>
+        <div class="btn-glow"></div>
+      </button>
+
+      <div class="search-container">
+        <input 
+          type="text" 
+          id="searchInput" 
+          class="search-input" 
+          data-i18n-placeholder="searchPlaceholder"
+          placeholder="🔍 Поиск твиков..."
+        >
+        <div class="search-glow"></div>
+      </div>
+
+      <button id="export" class="btn btn-secondary modern-btn" data-i18n="export">
+        📤 Экспорт
+      </button>
+      <button id="import" class="btn btn-secondary modern-btn" data-i18n="import">
+        📥 Импорт
+      </button>
+      <input type="file" id="importFile" accept=".json" hidden>
+    </div>
+
+    <div id="noResults" class="no-results" data-i18n="noResults" hidden>
+      <div class="no-results-icon">🤷‍♂️</div>
+      <div>Не найдено твиков по вашему запросу</div>
+    </div>
+
+    <div class="groups" id="groupsContainer"></div>
+  </div>
+
+  <div id="toast" class="toast" hidden>
+    <div class="toast-icon">🎉</div>
+    <span data-i18n="savedToast">Настройки сохранены!</span>
+  </div>
+
+  <!-- Floating particles background -->
+  <div class="bg-particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

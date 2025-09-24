@@ -1,0 +1,252 @@
+{
+  "appName": {
+    "message": "YouTube Enhancer by Mishmix"
+  },
+  "appDesc": {
+    "message": "Clean up YouTube with LASER precision and VIBRANT style! 🎨"
+  },
+
+  "grpPrimaryMenu": {
+    "message": "🏠 Primary Menu"
+  },
+  "grpPersonalNav": {
+    "message": "👤 Personal Navigation"
+  },
+  "grpContentFiltering": {
+    "message": "🎵 Content Filtering"
+  },
+  "grpInterfaceElements": {
+    "message": "🎨 Interface Elements"
+  },
+  "grpMoreFromYT": {
+    "message": "📺 More from YouTube Services"
+  },
+  "grpSystemLinks": {
+    "message": "⚙️ System Links & Settings"
+  },
+
+  "hideHome_title": {
+    "message": "Hide Home"
+  },
+  "hideHome_desc": {
+    "message": "Hide the Home button from the sidebar"
+  },
+
+  "hideYouButton_title": {
+    "message": "Hide You Button"
+  },
+  "hideYouButton_desc": {
+    "message": "Hide the You button from the sidebar menu"
+  },
+
+  "hideSubscriptionsMenuItem_title": {
+    "message": "Hide Subscriptions Menu Item"
+  },
+  "hideSubscriptionsMenuItem_desc": {
+    "message": "Hide the main Subscriptions menu item"
+  },
+
+  "hideSubscriptionsChannelsList_title": {
+    "message": "Hide Subscriptions Channels List"
+  },
+  "hideSubscriptionsChannelsList_desc": {
+    "message": "Hide the list of subscribed channels under Subscriptions (LASER PRECISION v1.2.4+)"
+  },
+
+  "removeEmptySubscriptionsBlock_title": {
+    "message": "Remove Empty Subscriptions Block"
+  },
+  "removeEmptySubscriptionsBlock_desc": {
+    "message": "Hide the entire subscriptions section if no channels are visible"
+  },
+
+  "hideCollapseButton_title": {
+    "message": "Hide Collapse Button"
+  },
+  "hideCollapseButton_desc": {
+    "message": "Hide the Collapse/Show more button in subscriptions section"
+  },
+
+  "hideShortsMenuItem_title": {
+    "message": "Hide Shorts Menu Item"
+  },
+  "hideShortsMenuItem_desc": {
+    "message": "Hide the YouTube Shorts menu item"
+  },
+
+  "hideYouTubeMusicMenuItem_title": {
+    "message": "Hide YouTube Music Menu Item"
+  },
+  "hideYouTubeMusicMenuItem_desc": {
+    "message": "Hide the YouTube Music link"
+  },
+
+  "hideDownloads_title": {
+    "message": "Hide Downloads"
+  },
+  "hideDownloads_desc": {
+    "message": "Hide the Downloads menu item"
+  },
+
+  "hideYourVideos_title": {
+    "message": "Hide Your Videos"
+  },
+  "hideYourVideos_desc": {
+    "message": "Hide Your Videos and channel video pages"
+  },
+
+  "hideNavigatorBlock_title": {
+    "message": "Hide Navigator/Explore Block"
+  },
+  "hideNavigatorBlock_desc": {
+    "message": "Hide the entire Explore section with Gaming, Music, Sports, etc."
+  },
+
+  "hideHistory_title": {
+    "message": "Hide History"
+  },
+  "hideHistory_desc": {
+    "message": "Hide the Watch History menu item (PROTECTED from subscription fixes)"
+  },
+
+  "hidePlaylists_title": {
+    "message": "Hide Playlists"
+  },
+  "hidePlaylists_desc": {
+    "message": "Hide all playlists except Watch Later and Liked videos (PROTECTED)"
+  },
+
+  "hideWatchLater_title": {
+    "message": "Hide Watch Later"
+  },
+  "hideWatchLater_desc": {
+    "message": "Hide the Watch Later playlist (PROTECTED)"
+  },
+
+  "hideLiked_title": {
+    "message": "Hide Liked Videos"
+  },
+  "hideLiked_desc": {
+    "message": "Hide the Liked videos playlist (PROTECTED)"
+  },
+
+  "hideYourClips_title": {
+    "message": "Hide Your Clips"
+  },
+  "hideYourClips_desc": {
+    "message": "Hide the Your clips menu item (PROTECTED)"
+  },
+
+  "hideJams_title": {
+    "message": "Hide Jams"
+  },
+  "hideJams_desc": {
+    "message": "Hide Jam playlists from homepage recommendations"
+  },
+
+  "hideAutoDubInfo_title": {
+    "message": "Hide Auto-dub Info"
+  },
+  "hideAutoDubInfo_desc": {
+    "message": "Hide auto-dubbing information on video watch pages"
+  },
+
+  "hideCreateButton_title": {
+    "message": "Hide Create Button"
+  },
+  "hideCreateButton_desc": {
+    "message": "Hide the Create button in the top navigation"
+  },
+
+  "hideSponsorshipElements_title": {
+    "message": "Hide Sponsorship Elements"
+  },
+  "hideSponsorshipElements_desc": {
+    "message": "Hide all sponsorship-related buttons and sections"
+  },
+
+  "hideYouTubeStudio_title": {
+    "message": "Hide YouTube Studio"
+  },
+  "hideYouTubeStudio_desc": {
+    "message": "Hide the YouTube Studio link"
+  },
+
+  "hideYouTubeKids_title": {
+    "message": "Hide YouTube Kids"
+  },
+  "hideYouTubeKids_desc": {
+    "message": "Hide the YouTube Kids link"
+  },
+
+  "hideMoreFromYouTubeBlockWhenEmpty_title": {
+    "message": "Hide Empty More from YouTube Block"
+  },
+  "hideMoreFromYouTubeBlockWhenEmpty_desc": {
+    "message": "Hide the More from YouTube section when no items are visible"
+  },
+
+  "hideReportHistory_title": {
+    "message": "Hide Report History"
+  },
+  "hideReportHistory_desc": {
+    "message": "Hide the Report history link"
+  },
+
+  "hideHelp_title": {
+    "message": "Hide Help"
+  },
+  "hideHelp_desc": {
+    "message": "Hide Help and Support links"
+  },
+
+  "hideSendFeedback_title": {
+    "message": "Hide Send Feedback"
+  },
+  "hideSendFeedback_desc": {
+    "message": "Hide Send feedback link"
+  },
+
+  "hideGuidePrimarySecondaryLinks_title": {
+    "message": "Hide Guide Links"
+  },
+  "hideGuidePrimarySecondaryLinks_desc": {
+    "message": "Hide primary and secondary guide links at the bottom"
+  },
+
+  "removeCopyrightNode_title": {
+    "message": "Remove Copyright"
+  },
+  "removeCopyrightNode_desc": {
+    "message": "Remove the copyright notice from the sidebar"
+  },
+
+  "hideSettings_title": {
+    "message": "Hide Settings"
+  },
+  "hideSettings_desc": {
+    "message": "Hide the Settings menu item"
+  },
+
+  "enableAll": {
+    "message": "✨ Enable All"
+  },
+  "disableAll": {
+    "message": "🔥 Disable All"
+  },
+  "export": {
+    "message": "📤 Export"
+  },
+  "import": {
+    "message": "📥 Import"
+  },
+  "searchPlaceholder": {
+    "message": "🔍 Search tweaks..."
+  },
+  "savedToast": {
+    "message": "🎉 Settings saved!"
+  },
+  "noResults": {
+    "message": "🤷‍♂️ No tweaks found matching your search"
+  }
+}

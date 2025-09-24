@@ -1,6 +1,6 @@
 /**
  * YouTube Enhancer Options Page - VIBRANT VISUAL REMASTER v1.2.5 🎨
- * @fileoverview Options with multiple themes, animations, and modern UI
+ * @fileoverview Options with a single neon theme, animations, and modern UI
  */
 
 (() => {
@@ -9,7 +9,7 @@
   let currentFlags = {};
   let searchTimeout = null;
   let isAllEnabled = false;
-  let currentTheme = 'default';
+  const CURRENT_THEME = 'neon';
 
   // Group icons mapping 🎨
   const GROUP_ICONS = {
@@ -20,45 +20,6 @@
     moreFromYT: '📺',
     systemLinks: '⚙️'
   };
-
-  /**
-   * Initialize theme system
-   */
-  function initThemes() {
-    // Load saved theme
-    const savedTheme = localStorage.getItem('yte-theme') || 'default';
-    applyTheme(savedTheme);
-
-    // Setup theme selector
-    const themeOptions = document.querySelectorAll('.theme-option');
-    themeOptions.forEach(option => {
-      option.addEventListener('click', () => {
-        const theme = option.getAttribute('data-theme');
-        applyTheme(theme);
-        localStorage.setItem('yte-theme', theme);
-      });
-    });
-  }
-
-  /**
-   * Apply theme
-   */
-  function applyTheme(theme) {
-    currentTheme = theme;
-    document.body.setAttribute('data-theme', theme);
-
-    // Update active theme indicator
-    document.querySelectorAll('.theme-option').forEach(option => {
-      option.classList.remove('active');
-    });
-
-    const activeOption = document.querySelector(`[data-theme="${theme}"]`);
-    if (activeOption) {
-      activeOption.classList.add('active');
-    }
-
-    console.log(`🎨 Applied theme: ${theme}`);
-  }
 
   /**
    * Initialize i18n
@@ -131,26 +92,6 @@
   }
 
   /**
-   * Show animated toast notification
-   */
-  function showToast(messageKey = 'savedToast') {
-    const toast = document.getElementById('toast');
-    const message = chrome.i18n.getMessage(messageKey) || 'Настройки сохранены!';
-    toast.querySelector('[data-i18n="savedToast"]').textContent = message;
-    toast.hidden = false;
-
-    // Add celebration animation
-    setTimeout(() => {
-      toast.style.animation = 'toastSlide 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
-    }, 10);
-
-    setTimeout(() => {
-      toast.hidden = true;
-      toast.style.animation = '';
-    }, 2500);
-  }
-
-  /**
    * Debounced save function with visual feedback
    */
   const debouncedSave = (() => {
@@ -163,7 +104,6 @@
 
       timeout = setTimeout(async () => {
         await saveSettings(flags);
-        showToast();
         document.body.style.cursor = '';
       }, 250);
     };
@@ -520,7 +460,7 @@
   function exportSettings() {
     const data = {
       version: '1.2.5-VISUAL-REMASTER',
-      theme: currentTheme,
+      theme: CURRENT_THEME,
       settings: currentFlags,
       timestamp: new Date().toISOString()
     };
@@ -529,7 +469,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `youtube-enhancer-settings-v1.2.5-${currentTheme}.json`;
+    a.download = `youtube-enhancer-settings-v1.2.5-${CURRENT_THEME}.json`;
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -561,18 +501,12 @@
 
           currentFlags = validSettings;
 
-          // Import theme if available
-          if (data.theme) {
-            applyTheme(data.theme);
-            localStorage.setItem('yte-theme', data.theme);
-          }
-
           Object.keys(GROUPS).forEach(groupId => {
             updateGroupUI(groupId);
           });
 
           debouncedSave(currentFlags);
-          showToast('🎉 Настройки и тема импортированы!');
+          console.log('🎉 Настройки импортированы!');
         } else {
           alert('Неверный формат файла');
         }
@@ -667,7 +601,6 @@
     console.log('🎨 Initializing Visual Remaster v1.2.5...');
 
     initI18n();
-    initThemes();
     await loadSettings();
 
     // Create groups with staggered animation

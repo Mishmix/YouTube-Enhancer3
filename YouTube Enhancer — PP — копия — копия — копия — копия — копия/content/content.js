@@ -5,45 +5,82 @@
 (() => {
   'use strict';
 
-  const { 
-    $all, 
-    hideEntryByHref, 
-    hideEntryByText, 
-    hideSubscriptionsChannelsList, 
-    removeEmptySectionIfNoVisibleEntries, 
+  const {
+    $all,
+    hideEntryByHref,
+    hideEntryByText,
+    hideSubscriptionsChannelsList,
+    removeEmptySectionIfNoVisibleEntries,
     hideSectionByTitle,
     hideEmptySections,
     hideJams,
     hideCreateButton,
     hideAutoDubInfo,
     hideSponsorshipElements,
-    findSectionByAnyEndpoint, 
-    deferApply 
+    findSectionByAnyEndpoint,
+    deferApply
   } = window.YTEHelpers;
   const { GROUPS, TWEAKS } = window.YTETweaks;
 
-  let cachedFlags = {};
+  const FLAG_CACHE_KEY = 'yte_cached_flags_v1';
+
+  function normalizeFlags(rawFlags = {}) {
+    const flags = {};
+    Object.keys(TWEAKS).forEach(tweakId => {
+      if (Object.prototype.hasOwnProperty.call(rawFlags, tweakId)) {
+        flags[tweakId] = !!rawFlags[tweakId];
+      } else {
+        flags[tweakId] = TWEAKS[tweakId].defaultEnabled;
+      }
+    });
+    return flags;
+  }
+
+  function loadCachedFlagsSync() {
+    try {
+      const raw = localStorage.getItem(FLAG_CACHE_KEY);
+      if (!raw) {
+        return null;
+      }
+
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') {
+        return normalizeFlags(parsed);
+      }
+    } catch (error) {
+      console.warn('YTE: Failed to read cached flags, ignoring cache.', error);
+    }
+    return null;
+  }
+
+  function saveCachedFlagsSync(flags) {
+    try {
+      localStorage.setItem(FLAG_CACHE_KEY, JSON.stringify(flags));
+    } catch (error) {
+      console.warn('YTE: Failed to cache flags locally.', error);
+    }
+  }
+
+  const cachedFlagsFromStorage = loadCachedFlagsSync();
+  let cachedFlags = cachedFlagsFromStorage ? { ...cachedFlagsFromStorage } : {};
   let isApplying = false;
+  let flagsReadyPromise = null;
 
   async function loadFlags() {
     try {
-      let result = await chrome.storage.sync.get(null);
+      let result = await chrome.storage.local.get(null);
       if (!result || Object.keys(result).length === 0) {
-        result = await chrome.storage.local.get(null);
+        result = await chrome.storage.sync.get(null);
       }
 
-      const flags = {};
-      Object.keys(TWEAKS).forEach(tweakId => {
-        flags[tweakId] = result[tweakId] ?? TWEAKS[tweakId].defaultEnabled;
-      });
+      const flags = normalizeFlags(result);
+      saveCachedFlagsSync(flags);
 
       return flags;
     } catch (error) {
       console.warn('YTE: Error loading flags, using defaults:', error);
-      const flags = {};
-      Object.keys(TWEAKS).forEach(tweakId => {
-        flags[tweakId] = TWEAKS[tweakId].defaultEnabled;
-      });
+      const flags = normalizeFlags();
+      saveCachedFlagsSync(flags);
       return flags;
     }
   }
@@ -55,6 +92,16 @@
       html.setAttribute(attrName, flags[tweakId] ? '1' : '0');
     });
   }
+
+  if (cachedFlagsFromStorage) {
+    applyFlagsToHtml(cachedFlags);
+  }
+
+  flagsReadyPromise = loadFlags().then(flags => {
+    cachedFlags = { ...flags };
+    applyFlagsToHtml(flags);
+    return flags;
+  });
 
   function applyTweak(tweakId, enabled) {
     if (!enabled) return;
@@ -161,8 +208,12 @@
           break;
 
         case 'hideReportHistory':
-          hideEntryByHref(['/reporthistory'], false, ['Report history', 'История жалоб']);
-          hideEntryByText(['Report history', 'История жалоб'], false);
+          hideEntryByHref(
+            ['/reporthistory'],
+            false,
+            ['Report history', 'Complaints', 'История жалоб', 'Жалобы']
+          );
+          hideEntryByText(['Report history', 'Complaints', 'История жалоб', 'Жалобы'], false);
           break;
 
         case 'hideHelp':
@@ -223,7 +274,15 @@
       console.log('🎨 YTE v1.2.5 VISUAL REMASTER: Applying tweaks...');
 
       if (!flags) {
-        flags = await loadFlags();
+        if (!flagsReadyPromise) {
+          flagsReadyPromise = loadFlags().then(latestFlags => {
+            cachedFlags = { ...latestFlags };
+            applyFlagsToHtml(latestFlags);
+            return latestFlags;
+          });
+        }
+
+        flags = await flagsReadyPromise;
       }
 
       cachedFlags = { ...flags };
@@ -272,6 +331,7 @@
         if (hasRelevantChanges) {
           deferApply(async () => {
             const newFlags = await loadFlags();
+            flagsReadyPromise = Promise.resolve(newFlags);
             await applyAll(newFlags);
           }, 'storage', 100);
         }

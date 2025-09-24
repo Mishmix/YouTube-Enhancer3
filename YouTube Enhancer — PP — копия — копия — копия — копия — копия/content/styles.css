@@ -16,6 +16,14 @@ html[data-yte-hide-subscriptions-menu-item="1"] ytd-guide-entry-renderer:has(a[h
   display: none !important;
 }
 
+html[data-yte-hide-report-history="1"] ytd-guide-entry-renderer:has(a[href*="/reporthistory"]) {
+  display: none !important;
+}
+
+html[data-yte-hide-report-history="1"] tp-yt-paper-item:has(+ a[href*="/reporthistory"]) {
+  display: none !important;
+}
+
 html[data-yte-hide-shorts-menu-item="1"] ytd-guide-entry-renderer:has(a[href="/shorts"]):not([is-header]) {
   display: none !important;
 }

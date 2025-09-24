@@ -161,8 +161,12 @@
           break;
 
         case 'hideReportHistory':
-          hideEntryByHref(['/reporthistory'], false, ['Report history', 'История жалоб']);
-          hideEntryByText(['Report history', 'История жалоб'], false);
+          hideEntryByHref(
+            ['/reporthistory'],
+            false,
+            ['Report history', 'Complaints', 'История жалоб', 'Жалобы']
+          );
+          hideEntryByText(['Report history', 'Complaints', 'История жалоб', 'Жалобы'], false);
           break;
 
         case 'hideHelp':
